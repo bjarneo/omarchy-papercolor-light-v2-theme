@@ -2,9 +2,7 @@
 
 This light theme pairs the PaperColor Light palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Sumi, Koi, Sparrow, Snow Gate](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Sumi, Koi, Sparrow, Snow Gate](screenshots/gallery.webp)
 
 ## Install
 
